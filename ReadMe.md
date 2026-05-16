@@ -1,8 +1,4 @@
 ### Emaily app
-
-This app is hosted at 
-https://morning-hollows-11531.herokuapp.com/
-
 Client side Code is under client folder
 
 ### To start server locally
